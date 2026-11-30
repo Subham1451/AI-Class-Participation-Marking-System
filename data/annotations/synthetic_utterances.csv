@@ -1,0 +1,99 @@
+id,source,topic,text,form,R,C,D,CT,E,A,V,Q,category,category_name
+SYN001,synthetic,Decision Trees,"A decision tree splits the data on the feature that best separates the classes, for example splitting loan applicants by income first because it separates defaulters from non-defaulters most cleanly.",ANSWER,5,5,4,0,2,4,4,4.45,1,High-value contribution
+SYN002,synthetic,Decision Trees,"Choosing splits by Gini impurity means the tree picks questions that make each resulting group as pure as possible, which is why a medical tree might ask about blood pressure before age.",ANSWER,5,5,4,0,3,3,3,4.15,1,High-value contribution
+SYN003,synthetic,Decision Trees,"Decision trees are easy to explain to non-technical people, because a bank can show a customer the exact chain of questions that led to a loan rejection.",EXAMPLE,4,5,3,0,3,5,5,4.3,1,High-value contribution
+SYN004,synthetic,Random Forest,"A random forest reduces overfitting because averaging many different trees cancels out their individual errors, much like averaging many guesses of the number of beans in a jar.",ANSWER,5,5,4,0,3,4,4,4.45,1,High-value contribution
+SYN005,synthetic,Random Forest,"Because each tree only sees a random subset of features, a few very strong features cannot dominate every tree, so the trees make different mistakes and the vote is more reliable.",ANSWER,5,5,5,0,4,0,4,4.7,1,High-value contribution
+SYN006,synthetic,Random Forest,"In fraud detection a random forest can combine hundreds of trees, each noticing different patterns in transactions, so it catches fraud that a single tree would miss.",EXAMPLE,4,4,3,0,3,5,5,4.05,1,High-value contribution
+SYN007,synthetic,Overfitting,"A deep tree can memorise a single unusual customer as its own branch, so it looks perfect on training data but fails on new customers; limiting depth or pruning stops this.",ANSWER,5,5,5,0,3,3,3,4.4,1,High-value contribution
+SYN008,synthetic,Overfitting,"If a model scores 99 percent on training data but 60 percent on test data, it has memorised noise, and the gap between the two scores is how we detect overfitting.",ANSWER,5,5,4,0,3,3,3,4.15,1,High-value contribution
+SYN009,synthetic,Overfitting,"Overfitting is like a student memorising last year's paper: perfect on those exact questions, but lost when the questions change.",ANSWER,5,4,3,0,3,3,3,3.65,1,High-value contribution
+SYN010,synthetic,Overfitting,"More training data reduces overfitting because noise averages out, which is why a model trained on ten students overfits far more than one trained on ten thousand.",ANSWER,5,5,4,0,4,3,4,4.45,1,High-value contribution
+SYN011,synthetic,Clustering,"A telecom company could cluster customers by monthly usage and complaints, then offer retention plans to the group most likely to leave.",EXAMPLE,4,4,3,0,3,5,5,4.05,1,High-value contribution
+SYN012,synthetic,Clustering,"A city planner could cluster neighbourhoods by income, population density and distance to hospitals, so mobile clinics go to the group with the poorest healthcare access.",EXAMPLE,5,4,3,0,3,5,5,4.25,1,High-value contribution
+SYN013,synthetic,Clustering,"K-means works by repeatedly assigning each point to its nearest centre and then moving each centre to the average of its points, until the groups stop changing.",ANSWER,5,5,4,0,3,0,3,4.15,1,High-value contribution
+SYN014,synthetic,Clustering,"Since clustering has no labels, we judge it by whether the groups are useful, for example whether each customer segment responds differently to a discount.",ANSWER,5,4,4,0,4,4,4,4.2,1,High-value contribution
+SYN015,synthetic,Decision Trees,A decision tree asks yes or no questions to reach a prediction.,ANSWER,4,4,2,0,0,0,0,2.3,2,Relevant contribution
+SYN016,synthetic,Decision Trees,A decision tree can be used for classification.,ANSWER,4,4,1,0,0,0,0,2.05,2,Relevant contribution
+SYN017,synthetic,Decision Trees,The tree splits the data into smaller groups.,ANSWER,4,4,2,0,0,0,0,2.3,2,Relevant contribution
+SYN018,synthetic,Decision Trees,Gini impurity measures how mixed a group is.,ANSWER,5,5,2,0,0,0,0,2.75,2,Relevant contribution
+SYN019,synthetic,Random Forest,Random forest is a collection of decision trees.,ANSWER,4,5,1,0,0,0,0,2.3,2,Relevant contribution
+SYN020,synthetic,Random Forest,Each tree in a random forest gets a random sample of the data.,ANSWER,5,5,2,0,0,0,0,2.75,2,Relevant contribution
+SYN021,synthetic,Random Forest,The forest takes a majority vote of the trees.,ANSWER,5,5,2,0,0,0,0,2.75,2,Relevant contribution
+SYN022,synthetic,Random Forest,Random forests are usually more accurate than a single tree.,ANSWER,4,4,2,0,0,0,0,2.3,2,Relevant contribution
+SYN023,synthetic,Overfitting,Overfitting means the model does well on training data but badly on new data.,ANSWER,5,5,2,0,0,0,0,2.75,2,Relevant contribution
+SYN024,synthetic,Overfitting,Overfitting is when the model memorises the training data.,ANSWER,5,4,2,0,0,0,0,2.5,2,Relevant contribution
+SYN025,synthetic,Overfitting,A test set helps us check whether a model is overfitting.,ANSWER,4,5,2,0,0,0,0,2.55,2,Relevant contribution
+SYN026,synthetic,Clustering,Clustering groups similar items together without labels.,ANSWER,5,5,2,0,0,0,0,2.75,2,Relevant contribution
+SYN027,synthetic,Clustering,K-means is a clustering method.,ANSWER,4,5,1,0,0,0,0,2.3,2,Relevant contribution
+SYN028,synthetic,Clustering,In k-means we have to choose the number of clusters first.,ANSWER,5,5,2,0,0,0,0,2.75,2,Relevant contribution
+SYN029,synthetic,Decision Trees,"Can a decision tree also predict a number, like a house price?",QUESTION,4,5,3,0,4,0,4,4,3,Clarification question
+SYN030,synthetic,Decision Trees,How does the tree decide which feature to split on first?,QUESTION,5,5,3,0,3,0,3,3.9,3,Clarification question
+SYN031,synthetic,Decision Trees,What happens if two features give the same impurity reduction?,QUESTION,4,5,4,0,4,0,4,4.25,3,Clarification question
+SYN032,synthetic,Decision Trees,Can you explain what a leaf node is?,QUESTION,4,5,2,0,3,0,3,3.45,3,Clarification question
+SYN033,synthetic,Random Forest,How many trees do we usually need in a random forest?,QUESTION,5,5,3,0,3,0,3,3.9,3,Clarification question
+SYN034,synthetic,Random Forest,Does a random forest work for regression problems as well?,QUESTION,4,5,3,0,4,0,4,4,3,Clarification question
+SYN035,synthetic,Random Forest,Can you explain why choosing random features makes the trees different?,QUESTION,5,5,3,0,3,0,3,3.9,3,Clarification question
+SYN036,synthetic,Overfitting,Can you explain what overfitting means?,QUESTION,4,5,2,0,3,0,3,3.45,3,Clarification question
+SYN037,synthetic,Overfitting,How do we know when a model has started to overfit?,QUESTION,5,5,3,0,4,0,4,4.2,3,Clarification question
+SYN038,synthetic,Overfitting,Would collecting more data fix overfitting in a deep tree?,QUESTION,5,5,4,0,4,0,4,4.45,3,Clarification question
+SYN039,synthetic,Clustering,Can you explain why the number of clusters matters?,QUESTION,5,5,3,0,3,0,3,3.9,3,Clarification question
+SYN040,synthetic,Clustering,Can we use clustering to find groups of households that need different welfare schemes?,QUESTION,5,5,3,0,4,5,5,4.5,3,Clarification question
+SYN041,synthetic,Clustering,How do we choose the best value of k?,QUESTION,5,5,3,0,4,0,4,4.2,3,Clarification question
+SYN042,synthetic,Clustering,Is clustering supervised or unsupervised learning?,QUESTION,4,5,2,0,3,0,3,3.45,3,Clarification question
+SYN043,synthetic,Random Forest,"Adding to that, the randomness in choosing features makes the trees less correlated, which improves the ensemble.",ELABORATE,5,5,4,0,5,0,5,4.75,4,Extension / elaboration
+SYN044,synthetic,Random Forest,"Building on that, averaging many trees lowers variance without raising bias much.",ELABORATE,5,4,4,0,4,0,4,4.2,4,Extension / elaboration
+SYN045,synthetic,Random Forest,"To add to what was said, each tree can also be tested on the data it never saw, which gives a free estimate of accuracy.",ELABORATE,5,5,4,0,5,0,5,4.75,4,Extension / elaboration
+SYN046,synthetic,Decision Trees,"Extending that point, the first split is chosen by comparing impurity reduction across every feature.",ELABORATE,5,4,3,0,4,0,4,3.95,4,Extension / elaboration
+SYN047,synthetic,Decision Trees,"Also, once the tree is built, we can read off its rules as simple if-then statements.",ELABORATE,4,5,3,0,4,0,4,4,4,Extension / elaboration
+SYN048,synthetic,Overfitting,"Following on from that, pruning removes branches that only fit noise, so the tree generalises better.",ELABORATE,5,5,4,0,4,0,4,4.45,4,Extension / elaboration
+SYN049,synthetic,Overfitting,"Adding to the memorising point, the model also fits random fluctuations, which is why training accuracy keeps rising while test accuracy falls.",ELABORATE,5,5,4,0,5,0,5,4.75,4,Extension / elaboration
+SYN050,synthetic,Overfitting,"Building on that, cross-validation helps because it tests the model on several different held-out parts of the data.",ELABORATE,5,5,4,0,4,0,4,4.45,4,Extension / elaboration
+SYN051,synthetic,Clustering,"Building on that, we can plot the within-group distance for different k and pick the point where the drop flattens out.",ELABORATE,5,5,4,0,5,0,5,4.75,4,Extension / elaboration
+SYN052,synthetic,Clustering,"To add to that, the groups depend on which features we choose, so clustering on income alone gives different households than clustering on income and health.",ELABORATE,5,5,4,0,5,0,5,4.75,4,Extension / elaboration
+SYN053,synthetic,Clustering,"Extending the household example, the government could then check whether each cluster responds differently to a scheme.",ELABORATE,5,4,3,0,4,4,4,3.95,4,Extension / elaboration
+SYN054,synthetic,Clustering,"Continuing that idea, scaling the features first matters, because income in rupees would otherwise outweigh every other feature.",ELABORATE,5,5,4,0,5,0,5,4.75,4,Extension / elaboration
+SYN055,synthetic,Random Forest,But doesn't using hundreds of trees make it slower and harder to interpret than a single tree?,CHALLENGE,4,4,4,5,4,0,5,4.3,5,Critical contribution
+SYN056,synthetic,Random Forest,"I disagree that more trees is always better, because after a point the accuracy stops improving and only the cost grows.",CHALLENGE,5,4,4,5,3,0,5,4.5,5,Critical contribution
+SYN057,synthetic,Decision Trees,"Isn't a decision tree too unstable to trust, since a small change in the data can give a completely different tree?",CHALLENGE,5,5,4,5,3,0,5,4.75,5,Critical contribution
+SYN058,synthetic,Decision Trees,"That seems wrong to me: pruning a tree would also reduce its accuracy on the training data, so is it really an improvement?",CHALLENGE,5,4,3,4,3,0,4,3.95,5,Critical contribution
+SYN059,synthetic,Overfitting,"But if we prune the tree early, wouldn't underfitting become the problem instead?",CHALLENGE,4,4,4,5,4,0,5,4.3,5,Critical contribution
+SYN060,synthetic,Overfitting,"Is a big gap between training and test scores always overfitting, or could the test set just be unusually hard?",CHALLENGE,5,5,4,5,4,0,5,4.75,5,Critical contribution
+SYN061,synthetic,Overfitting,"I don't agree that more data always fixes overfitting, because if the model is too complex it can still memorise the larger set.",CHALLENGE,5,4,4,4,3,0,4,4.2,5,Critical contribution
+SYN062,synthetic,Clustering,"But k-means assumes roughly round clusters, so wouldn't it fail on households whose real groups have an odd shape?",CHALLENGE,4,5,4,5,4,0,5,4.55,5,Critical contribution
+SYN063,synthetic,Clustering,"Isn't it risky to give different welfare schemes to clusters, since the groups are just patterns and might be unfair to some families?",CHALLENGE,4,4,3,5,4,0,5,4.05,5,Critical contribution
+SYN064,synthetic,Clustering,"I'm not convinced that choosing k by the elbow is reliable, because many datasets have no clear bend.",CHALLENGE,5,4,4,5,3,0,5,4.5,5,Critical contribution
+SYN065,synthetic,Clustering,"Compared with supervised methods, clustering is harder to judge, since there is no correct answer to check against.",CHALLENGE,5,5,3,4,3,0,4,4.2,5,Critical contribution
+SYN066,synthetic,Random Forest,A single decision tree may actually be better than a forest when the bank must explain every decision to customers.,CHALLENGE,4,5,4,4,3,0,4,4.25,5,Critical contribution
+SYN067,synthetic,Decision Trees,Yes sir.,AGREE,2,3,0,0,0,0,0,0,6,Superficial contribution
+SYN068,synthetic,Random Forest,Exactly.,AGREE,2,3,0,0,0,0,0,0,6,Superficial contribution
+SYN069,synthetic,Overfitting,Right sir.,AGREE,2,3,0,0,0,0,0,0,6,Superficial contribution
+SYN070,synthetic,Clustering,I agree.,AGREE,2,3,0,0,0,0,0,0,6,Superficial contribution
+SYN071,synthetic,Decision Trees,"Okay sir, understood.",AGREE,2,3,0,0,0,0,0,0,6,Superficial contribution
+SYN072,synthetic,Random Forest,"Correct, sir.",AGREE,2,3,0,0,0,0,0,0,6,Superficial contribution
+SYN073,synthetic,Decision Trees,"Sir, machine learning is the future of every job nowadays.",OTHER,1,3,0,0,0,0,0,0.95,6,Superficial contribution
+SYN074,synthetic,Random Forest,"Sir, AI is everywhere nowadays.",OTHER,1,3,0,0,0,0,0,0.95,6,Superficial contribution
+SYN075,synthetic,Overfitting,"Sir, can we use AI for everything?",QUESTION,1,3,0,0,0,0,0,0.95,6,Superficial contribution
+SYN076,synthetic,Clustering,Data science is a very popular subject these days.,OTHER,1,3,0,0,0,0,0,0.95,6,Superficial contribution
+SYN077,synthetic,Decision Trees,"Sir, computers are getting smarter every year.",OTHER,1,3,0,0,0,0,0,0.95,6,Superficial contribution
+SYN078,synthetic,Random Forest,"Sir, I read that AI will change the world.",OTHER,1,3,0,0,0,0,0,0.95,6,Superficial contribution
+SYN079,synthetic,Overfitting,"Overfitting happens when the model is too simple to capture the pattern, so adding more trees makes the model more complex and fixes it.",ANSWER,5,1,2,0,0,0,0,1.75,6,Superficial contribution
+SYN080,synthetic,Random Forest,A random forest uses a single very deep tree trained on all the data.,ANSWER,5,1,2,0,0,0,0,1.75,6,Superficial contribution
+SYN081,synthetic,Clustering,"K-means needs labelled data, so it is a supervised method.",ANSWER,5,1,2,0,0,0,0,1.75,6,Superficial contribution
+SYN082,synthetic,Decision Trees,A decision tree always gives the best possible accuracy on any dataset.,ANSWER,4,1,2,0,0,0,0,1.55,6,Superficial contribution
+SYN083,synthetic,Clustering,Clustering is also there in the syllabus.,OTHER,3,3,0,0,0,0,0,1.35,6,Superficial contribution
+SYN084,synthetic,Decision Trees,Decision trees are a thing in machine learning.,OTHER,3,3,0,0,0,0,0,1.35,6,Superficial contribution
+SYN085,synthetic,Overfitting,This topic is important for exams.,OTHER,2,3,0,0,0,0,0,1.15,6,Superficial contribution
+SYN086,synthetic,Random Forest,"Sir, this chapter looks very long.",OTHER,2,3,0,0,0,0,0,1.15,6,Superficial contribution
+SYN087,synthetic,Decision Trees,What time is the next class?,QUESTION,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN088,synthetic,Random Forest,I think Ludo is a better game.,OTHER,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN089,synthetic,Overfitting,"Sir, is the cricket match tonight?",QUESTION,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN090,synthetic,Clustering,Can we have a break for tea now?,QUESTION,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN091,synthetic,Decision Trees,"Sir, when is the assignment deadline for the other course?",QUESTION,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN092,synthetic,Random Forest,I forgot my charger at home.,OTHER,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN093,synthetic,Overfitting,Who won the football match yesterday?,QUESTION,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN094,synthetic,Clustering,"Sir, the AC is too cold in this room.",OTHER,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN095,synthetic,Decision Trees,Is the canteen open after the class?,QUESTION,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN096,synthetic,Random Forest,Can someone open the window?,QUESTION,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN097,synthetic,Overfitting,What is the date of the holiday next week?,QUESTION,0,3,0,0,0,0,0,0,7,Unrelated contribution
+SYN098,synthetic,Clustering,"Sir, can I go to the washroom?",QUESTION,0,3,0,0,0,0,0,0,7,Unrelated contribution

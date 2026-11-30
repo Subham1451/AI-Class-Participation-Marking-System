@@ -1,0 +1,6 @@
+{
+  "name": "ClassVoice — Classroom Participation Assistant",
+  "description": "Local AI-assisted classroom audio transcription, speaker identification, and rubric-aligned participation scoring for teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

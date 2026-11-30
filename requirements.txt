@@ -1,0 +1,17 @@
+# Python 3.11 Windows 11 CPU-only requirements
+# IMPORTANT: keep av<17 so faster-whisper audio decoding works reliably
+av<17
+faster-whisper>=1.0.3,<2.0
+speechbrain>=1.0.0,<2.0
+torch>=2.1.0
+torchaudio>=2.1.0
+sentence-transformers>=2.6.0
+scikit-learn>=1.4.0
+pandas>=2.1.0
+numpy>=1.26.0,<2.0
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+openpyxl>=3.1.2
+pytest>=8.0.0
+huggingface-hub<1.0
